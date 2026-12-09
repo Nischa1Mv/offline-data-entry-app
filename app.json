@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "eKrishi Data Sync",
-    "slug": "ekrishi-data-sync",
+    "slug": "offline-data-entry-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
