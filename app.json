@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "eKrishi Data Sync",
-    "slug": "ekrishi-data-sync",
+    "slug": "offline-data-entry-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -59,6 +59,12 @@
       "eas": {
         "projectId": "2c0eae45-d891-4efc-920e-28579eb56cf4"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2c0eae45-d891-4efc-920e-28579eb56cf4"
     }
   }
 }
