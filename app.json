@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "offline-data-entry-app",
-    "slug": "offline-data-entry-app",
+    "name": "eKrishi Data Sync",
+    "slug": "ekrishi-data-sync",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "offlinedataentryapp",
+    "scheme": "ekrishidatasync",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -20,7 +20,7 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.dataentryapp.offline"
+      "package": "com.ekrishi.datasync"
     },
     "web": {
       "output": "static",
